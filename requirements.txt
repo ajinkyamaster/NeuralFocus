@@ -1,0 +1,8 @@
+opencv-python
+mediapipe==0.10.21
+numpy
+scipy
+pyttsx3
+plyer
+pystray
+Pillow
